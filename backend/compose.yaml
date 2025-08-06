@@ -1,0 +1,13 @@
+﻿services:
+  backend:
+    image: backend
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+
+  migrations:
+    image: migrations
+    build:
+      context: .
+      dockerfile: Migrations/Dockerfile
+
